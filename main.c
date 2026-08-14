@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-static const int prime_limit = 100;
+enum { prime_limit = 100 };
 
 static int is_prime(int number)
 {
