@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+enum { prime_limit = 100 };
+
 static int is_prime(int number)
 {
     if (number < 2) {
@@ -17,7 +19,7 @@ static int is_prime(int number)
 
 int main(void)
 {
-    for (int number = 2; number <= 100; ++number) {
+    for (int number = 2; number <= prime_limit; ++number) {
         if (is_prime(number)) {
             printf("%d ", number);
         }
